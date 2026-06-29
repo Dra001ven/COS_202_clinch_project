@@ -1,0 +1,24 @@
+# SERVER
+server.port=8080
+
+# SQLITE DATABASE
+spring.datasource.url=jdbc:sqlite:db/elizade_cbt.db
+spring.datasource.driver-class-name=org.sqlite.JDBC
+spring.datasource.username=
+spring.datasource.password=
+
+# EMAIL (Gmail SMTP)
+# Replace these with real credentials before running
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=your_ict_email@gmail.com
+spring.mail.password=your_16_char_app_password
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+spring.mail.properties.mail.smtp.starttls.required=true
+
+# OUTPUT FOLDER
+app.output.dir=output/
+
+# LOGGING
+logging.level.com.elizade=DEBUG
